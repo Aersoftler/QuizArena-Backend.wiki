@@ -20,7 +20,7 @@ Hier wird die API beschrieben, die der Backend-Server zur Verfügung stellt:
 | ------------- |------------- | ------------- | ------------- |
 | GET | xxx | xxx | gibt alle Sessions zurück |
 
-> /session/<session_name>[?update=[add-user|set-score]]
+> /session/<session_name>[?update=[add-user|set-score|close]]
 
 | HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
 | ------------- |------------- | ------------- | ------------- |
