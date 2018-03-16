@@ -28,3 +28,4 @@ Hier wird die API beschrieben, die der Backend-Server zur Verfügung stellt:
 | POST | xxx | category, private (bool), password, run-time(int) | erstellt Session mit session_name und einer Laufzeit von run-time in Stunden |
 | PATCH | update=add-user | user, password | fügt einen Nutzer user zu einer Session mit Session-Passwort (password hinzu |
 | PATCH | update=set-score | user, score | setzt den Session-Punktestand eines Nutzers user |
+| PATCH | update=close | user | schließt Session, wenn User Session-Admin
