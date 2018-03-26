@@ -29,3 +29,47 @@ Hier wird die API beschrieben, die der Backend-Server zur Verfügung stellt:
 | PATCH | update=add-user | user, password | fügt einen Nutzer user zu einer Session mit Session-Passwort (password hinzu |
 | PATCH | update=set-score | user, score | setzt den Session-Punktestand eines Nutzers user |
 | PATCH | update=close | user | schließt Session, wenn User Session-Admin
+
+# Fehler- und Status-Codes
+
+Beschreibung der Codes für Fehler- und Statusmeldungen.
+
+## User
+
+**Nachrichten**
+| Name | Code | Beschreibung |
+| ---- | ---- | ------------ |
+| PW_CHANGED_SUCCESS | pw_changed_success ||
+| DISPLAY_NAME_CHANGED_SUCCESS | display_name_changed_success |  |
+| SCORE_ADDED_SUCCESS | score_added_success |  |
+| USER_REGISTERED_SUCCESS | user_registered_success |  |
+
+**Fehler**
+| Name | Code | Beschreibung |
+| NOT_EXISTING_USER | not_existing_user |  |
+| NO_DISPLAY_NAME | no_display_name |  |
+| NO_PW | no_pw |  |
+| OLD_PW_MISMATCH | old_pw_missmatch |  |
+| NO_VALID_UPDATE_PARAM | no_valid_update_param |  |
+| USER_NOT_FOUND | user_not_found |  |
+
+## Session
+
+**Nachrichten**
+| Name | Code | Beschreibung |
+| USER_ADDED_SUCCESS | user_added_success |  |
+| SCORE_SET_SUCCESS | score_set_success |  |
+| SESSION_CREATED_SUCCESS | session_created_success |  |
+
+**Fehler**
+| Name | Code | Beschreibung |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
