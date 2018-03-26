@@ -40,21 +40,20 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 
 | Name | Code | Beschreibung |
 | ---- | ---- | ------------ |
-| PW_CHANGED_SUCCESS | pw_changed_success ||
-| DISPLAY_NAME_CHANGED_SUCCESS | display_name_changed_success |  |
-| SCORE_ADDED_SUCCESS | score_added_success |  |
-| USER_REGISTERED_SUCCESS | user_registered_success |  |
+| PW_CHANGED_SUCCESS | pw_changed_success | Passwort wurde geändert |
+| DISPLAY_NAME_CHANGED_SUCCESS | display_name_changed_success | Anzeigename wurde geändert |
+| SCORE_ADDED_SUCCESS | score_added_success | Score zum Userscore addiert |
+| USER_REGISTERED_SUCCESS | user_registered_success | User wurde registriert |
 
 **Fehler**
 
 | Name | Code | Beschreibung |
 | ---- | ---- | ------------ |
-| NOT_EXISTING_USER | not_existing_user |  |
-| NO_DISPLAY_NAME | no_display_name |  |
-| NO_PW | no_pw |  |
-| OLD_PW_MISMATCH | old_pw_missmatch |  |
-| NO_VALID_UPDATE_PARAM | no_valid_update_param |  |
-| USER_NOT_FOUND | user_not_found |  |
+| NOT_EXISTING_USER | not_existing_user | User existiert nicht |
+| NO_DISPLAY_NAME | no_display_name | User hat keinen Anzeigenamen |
+| NO_PW | no_pw | Kein Passwort übergeben |
+| OLD_PW_MISMATCH | old_pw_missmatch | Passwort stimmt nicht mit altem Passwort überein |
+| NO_VALID_UPDATE_PARAM | no_valid_update_param | Kein gültiger Parameter in der Anfrage |
 
 ## Session
 
@@ -62,20 +61,21 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 
 | Name | Code | Beschreibung |
 | ---- | ---- | ------------ |
-| USER_ADDED_SUCCESS | user_added_success |  |
-| SCORE_SET_SUCCESS | score_set_success |  |
-| SESSION_CREATED_SUCCESS | session_created_success |  |
+| USER_ADDED_SUCCESS | user_added_success | User wurde der Session hinzugefügt |
+| SCORE_SET_SUCCESS | score_set_success | Session Punktestand des Users gesetzt |
+| SESSION_CREATED_SUCCESS | session_created_success | Session wurde erstellt |
 
 **Fehler**
 
 | Name | Code | Beschreibung |
 | ---- | ---- | ------------ |
-| NO_MATCHING_CATEGORY | no_matching_categroy |  |
-| TYPE_MISMATCH | type_missmatch | |
-| TOO_MANY_QUESTIONS | too_many_questions |  |
-| NO_PW_FOR_PRIVATE_SESSION | no_pw_for_private_session |  |
-| PW_MISMATCH | pw_missmatch |  |
-| PERMISSION_DENIED | permission_denied |  |
+| NO_MATCHING_CATEGORY | no_matching_categroy | Übergebene Kategorie existiert nicht |
+| TYPE_MISMATCH | type_missmatch | Ein falscher Datentyp wurde übergeben |
+| TOO_MANY_QUESTIONS | too_many_questions | Die maximal erlaubte Anzahl von Fragen wurde überschritten |
+| NO_PW_FOR_PRIVATE_SESSION | no_pw_for_private_session | Es wurde kein Passwort für eine private Session vergeben |
+| PW_MISMATCH | pw_missmatch | Das eingegebene Passwort ist nicht korrekt |
+| PERMISSION_DENIED | permission_denied | Zugriff verweigert |
+| USER_NOT_FOUND | user_not_found | Nutzer konnte nicht gefunden werden |
 
 ## Fragen
 
@@ -83,4 +83,4 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 
 | Name | Code | Beschreibung |
 | ---- | ---- | ------------ |
-| ANSWER_COUNT_INVALID | answer_count_invalid |  |
+| ANSWER_COUNT_INVALID | answer_count_invalid | Die Anzahl der falschen Antworten ist nicht korrekt |
