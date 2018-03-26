@@ -48,6 +48,7 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 **Fehler**
 
 | Name | Code | Beschreibung |
+| ---- | ---- | ------------ |
 | NOT_EXISTING_USER | not_existing_user |  |
 | NO_DISPLAY_NAME | no_display_name |  |
 | NO_PW | no_pw |  |
@@ -60,6 +61,7 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 **Nachrichten**
 
 | Name | Code | Beschreibung |
+| ---- | ---- | ------------ |
 | USER_ADDED_SUCCESS | user_added_success |  |
 | SCORE_SET_SUCCESS | score_set_success |  |
 | SESSION_CREATED_SUCCESS | session_created_success |  |
@@ -67,6 +69,7 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 **Fehler**
 
 | Name | Code | Beschreibung |
+| ---- | ---- | ------------ |
 | NO_MATCHING_CATEGORY | no_matching_categroy |  |
 | TYPE_MISMATCH | type_missmatch | |
 | TOO_MANY_QUESTIONS | too_many_questions |  |
@@ -79,4 +82,5 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 **Fehler**
 
 | Name | Code | Beschreibung |
+| ---- | ---- | ------------ |
 | ANSWER_COUNT_INVALID | answer_count_invalid |  |
