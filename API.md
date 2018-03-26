@@ -37,6 +37,7 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 ## User
 
 **Nachrichten**
+
 | Name | Code | Beschreibung |
 | ---- | ---- | ------------ |
 | PW_CHANGED_SUCCESS | pw_changed_success ||
@@ -45,6 +46,7 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 | USER_REGISTERED_SUCCESS | user_registered_success |  |
 
 **Fehler**
+
 | Name | Code | Beschreibung |
 | NOT_EXISTING_USER | not_existing_user |  |
 | NO_DISPLAY_NAME | no_display_name |  |
@@ -56,20 +58,25 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 ## Session
 
 **Nachrichten**
+
 | Name | Code | Beschreibung |
 | USER_ADDED_SUCCESS | user_added_success |  |
 | SCORE_SET_SUCCESS | score_set_success |  |
 | SESSION_CREATED_SUCCESS | session_created_success |  |
 
 **Fehler**
+
 | Name | Code | Beschreibung |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| NO_MATCHING_CATEGORY | no_matching_categroy |  |
+| TYPE_MISMATCH | type_missmatch | |
+| TOO_MANY_QUESTIONS | too_many_questions |  |
+| NO_PW_FOR_PRIVATE_SESSION | no_pw_for_private_session |  |
+| PW_MISMATCH | pw_missmatch |  |
+| PERMISSION_DENIED | permission_denied |  |
+
+## Fragen
+
+**Fehler**
+
+| Name | Code | Beschreibung |
+| ANSWER_COUNT_INVALID | answer_count_invalid |  |
