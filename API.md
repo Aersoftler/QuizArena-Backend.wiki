@@ -84,3 +84,17 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 | Name | Code | Beschreibung |
 | ---- | ---- | ------------ |
 | ANSWER_COUNT_INVALID | answer_count_invalid | Die Anzahl der falschen Antworten ist nicht korrekt |
+
+## Kategorien
+
+**Nachrichten**
+
+| Name | Code | Beschreibung |
+| ---- | ---- | ------------ |
+| CATEGORY_ADDED_SUCCESS| category_added_success| Kategorie wurde erfolgreich hinzugefügt |
+
+**Fehler**
+
+| Name | Code | Beschreibung |
+| ---- | ---- | ------------ |
+| CATEGORY_ALREADY_EXISTS| category_exits_already| Kategorie, die hinzugefügt werden soll, existiert bereits |
