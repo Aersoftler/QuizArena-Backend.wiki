@@ -24,7 +24,7 @@ Hier wird die API beschrieben, die der Backend-Server zur Verfügung stellt:
 | ------------- |------------- | ------------- | ------------- |
 | PATCH | xxx | xxx | zum Ausloggen eines Users mit user_id |
 
-> /user/<user_id>/<token>
+> /user/<user_id>/<geräte_token>
 
 | HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
 | ------------- |------------- | ------------- | ------------- |
