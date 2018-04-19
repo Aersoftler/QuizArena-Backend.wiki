@@ -2,7 +2,7 @@ Hier wird die API beschrieben, die der Backend-Server zur Verfügung stellt:
 
 ## User
 
-> /user/<userid>[?update=[password|display_name|total_score]]
+> /user/<user_id>[?update=[password|display_name|total_score]]
 
 | HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
 | ------------- |------------- | ------------- | ------------- |
