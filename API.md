@@ -54,6 +54,7 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 | NO_PW | no_pw | Kein Passwort übergeben |
 | OLD_PW_MISMATCH | old_pw_missmatch | Passwort stimmt nicht mit altem Passwort überein |
 | NO_VALID_UPDATE_PARAM | no_valid_update_param | Kein gültiger Parameter in der Anfrage |
+| USER_ALREAFY_EXISTING | user_already_existing | User kann nicht registriert werden -> existiert bereits |
 
 ## Session
 
