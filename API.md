@@ -6,11 +6,29 @@ Hier wird die API beschrieben, die der Backend-Server zur Verfügung stellt:
 
 | HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
 | ------------- |------------- | ------------- | ------------- |
-| GET | xxx | xxx | gibt Daten zum Nutzer zur userid zurück |
-| POST | xxx | password | fügt einen neuen Nutzer mit userid und password hinzu |
+| GET | xxx | xxx | gibt Daten zum Nutzer zur user_id zurück |
+| POST | xxx | password | fügt einen neuen Nutzer mit user_id und password hinzu |
 | UPDATE | update=password | new_password, old_password | ändert das Passwort des Nutzer userid zum new_password, wenn ol_password zum aktuellen Passwort passt |
 | UPDATE | update=display_name | display_name | ändert den Anzeigenamen |
 | UPDATE | update=total_score | score | addiert score zum Globalen-Score von userid |
+
+> /user/<user_id>/login
+
+| HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
+| ------------- |------------- | ------------- | ------------- |
+| PATCH | xxx | password, token | zum Einloggen eines Users mit user_id (User wird automatisch an allen anderen Geräten ausgeloggt) |
+
+> /user/<user_id>/logout
+
+| HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
+| ------------- |------------- | ------------- | ------------- |
+| PATCH | xxx | xxx | zum Ausloggen eines Users mit user_id |
+
+> /user/<user_id>/<token>
+
+| HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
+| ------------- |------------- | ------------- | ------------- |
+| GET | xxx | xxx | Checkt, ob User mit user_id zum Geräte-Token passt |
 
 ## Session
 
@@ -44,6 +62,9 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 | DISPLAY_NAME_CHANGED_SUCCESS | display_name_changed_success | Anzeigename wurde geändert |
 | SCORE_ADDED_SUCCESS | score_added_success | Score zum Userscore addiert |
 | USER_REGISTERED_SUCCESS | user_registered_success | User wurde registriert |
+| USER_LOGIN_SUCCESS | user_login_success | User hat sich erfolgreich eingeloggt |
+| USER_LOGOUT_SUCCESS | user_logout_success | User hat sich erfolgreich ausgeloggt |
+| USER_TOKEN_CORRECT | user_token_correct | User und Geräte-Token stimmen überein |
 
 **Fehler**
 
@@ -55,6 +76,7 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 | OLD_PW_MISMATCH | old_pw_missmatch | Passwort stimmt nicht mit altem Passwort überein |
 | NO_VALID_UPDATE_PARAM | no_valid_update_param | Kein gültiger Parameter in der Anfrage |
 | USER_ALREAFY_EXISTING | user_already_existing | User kann nicht registriert werden -> existiert bereits |
+| USER_TOKEN_NOT_CORRECT | user_token_not_correct | User und Geräte-Token stimmen nicht überein |
 
 ## Session
 
@@ -74,7 +96,6 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 | TYPE_MISMATCH | type_missmatch | Ein falscher Datentyp wurde übergeben |
 | TOO_MANY_QUESTIONS | too_many_questions | Die maximal erlaubte Anzahl von Fragen wurde überschritten |
 | NO_PW_FOR_PRIVATE_SESSION | no_pw_for_private_session | Es wurde kein Passwort für eine private Session vergeben |
-| PW_MISMATCH | pw_missmatch | Das eingegebene Passwort ist nicht korrekt |
 | PERMISSION_DENIED | permission_denied | Zugriff verweigert |
 | USER_NOT_FOUND | user_not_found | Nutzer konnte nicht gefunden werden |
 
@@ -99,3 +120,11 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 | Name | Code | Beschreibung |
 | ---- | ---- | ------------ |
 | CATEGORY_ALREADY_EXISTS| category_exits_already| Kategorie, die hinzugefügt werden soll, existiert bereits |
+
+## User und Session
+
+**Fehler**
+
+| Name | Code | Beschreibung |
+| ---- | ---- | ------------ |
+| PW_MISMATCH | pw_missmatch | Das eingegebene Passwort ist nicht korrekt |
