@@ -38,12 +38,18 @@ Hier wird die API beschrieben, die der Backend-Server zur Verfügung stellt:
 | ------------- |------------- | ------------- | ------------- |
 | GET | xxx | xxx | gibt alle Sessions zurück |
 
+> /session/by_user/<user_id>
+
+| HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
+| ------------- |------------- | ------------- | ------------- |
+| GET | xxx | xxx | gibt zwei Session-Listen zurück: sessions_i_participate, sessions_to_participate |
+
 > /session/<session_id>[?update=[add-user|set-score|close]]
 
 | HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
 | ------------- |------------- | ------------- | ------------- |
 | GET | xxx | xxx | gibt Session mit session_id zurück |
-| POST | xxx | category, private (bool), password, run-time(int) | erstellt Session mit session_name und einer Laufzeit von run-time in Stunden |
+| POST | xxx | category, private (bool), password, run-time(int), user | erstellt Session mit session_name und einer Laufzeit von run-time in Stunden und einem Admin user |
 | PATCH | update=add-user | user, password | fügt einen Nutzer user zu einer Session mit Session-Passwort (password hinzu |
 | PATCH | update=set-score | user, score | setzt den Session-Punktestand eines Nutzers user |
 | PATCH | update=close | user | schließt Session, wenn User Session-Admin
