@@ -49,10 +49,18 @@ Hier wird die API beschrieben, die der Backend-Server zur Verfügung stellt:
 | HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
 | ------------- |------------- | ------------- | ------------- |
 | GET | xxx | xxx | gibt Session mit session_id zurück |
-| POST | xxx | category, private (bool), password, run-time(int), user | erstellt Session mit session_name und einer Laufzeit von run-time in Stunden und einem Admin user |
-| PATCH | update=add-user | user, password | fügt einen Nutzer user zu einer Session mit Session-Passwort (password hinzu |
+| POST | xxx | category, private (bool), password, run-time(int), user | erstellt eine session mit Namen (session_id) (nur hier wird der Name der Session zum ansprechen genutzt) und einer Laufzeit von run-time in Stunden und einem Admin user |
+| PATCH | update=add-user | user, password | fügt einen Nutzer user zu einer Session mit Session-Passwort (password) hinzu |
 | PATCH | update=set-score | user, score | setzt den Session-Punktestand eines Nutzers user |
 | PATCH | update=close | user | schließt Session, wenn User Session-Admin
+
+## Category
+
+> /category
+
+| HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
+| ------------- |------------- | ------------- | ------------- |
+| GET | xxx | xxx | gibt alle Kategorien zurück |
 
 # Fehler- und Status-Codes
 
