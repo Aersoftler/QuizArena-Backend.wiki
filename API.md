@@ -8,9 +8,9 @@ Hier wird die API beschrieben, die der Backend-Server zur Verfügung stellt:
 | ------------- |------------- | ------------- | ------------- |
 | GET | xxx | xxx | gibt Daten zum Nutzer zur user_id zurück |
 | POST | xxx | password, token, display_name | fügt einen neuen Nutzer mit user_id, password, display_name und Token des aktuellen Gerätes hinzu |
-| UPDATE | update=password | new_password, old_password | ändert das Passwort des Nutzer userid zum new_password, wenn ol_password zum aktuellen Passwort passt |
-| UPDATE | update=display_name | display_name | ändert den Anzeigenamen |
-| UPDATE | update=total_score | score | addiert score zum Globalen-Score von userid |
+| PATCH | update=password | new_password, old_password | ändert das Passwort des Nutzer userid zum new_password, wenn ol_password zum aktuellen Passwort passt |
+| PATCH | update=display_name | display_name | ändert den Anzeigenamen |
+| PATCH | update=total_score | score | addiert score zum Globalen-Score von userid |
 
 > /user/<user_id>/login
 
