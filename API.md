@@ -89,7 +89,7 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 | NO_PW | no_pw | Kein Passwort übergeben |
 | OLD_PW_MISMATCH | old_pw_missmatch | Passwort stimmt nicht mit altem Passwort überein |
 | NO_VALID_UPDATE_PARAM | no_valid_update_param | Kein gültiger Parameter in der Anfrage |
-| USER_ALREAFY_EXISTING | user_already_existing | User kann nicht registriert werden -> existiert bereits |
+| USER_ALREADY_EXISTING | user_already_existing | User kann nicht registriert werden -> existiert bereits |
 | USER_TOKEN_NOT_CORRECT | user_token_not_correct | User und Geräte-Token stimmen nicht überein |
 
 ## Session
@@ -112,6 +112,7 @@ Beschreibung der Codes für Fehler- und Statusmeldungen.
 | NO_PW_FOR_PRIVATE_SESSION | no_pw_for_private_session | Es wurde kein Passwort für eine private Session vergeben |
 | PERMISSION_DENIED | permission_denied | Zugriff verweigert |
 | USER_NOT_FOUND | user_not_found | Nutzer konnte nicht gefunden werden |
+| SESSION_ALREADY_CLOSED | session_already_closed | Session ist bereits geschlossen |
 
 ## Fragen
 
