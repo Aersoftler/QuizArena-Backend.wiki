@@ -38,13 +38,13 @@ Hier wird die API beschrieben, die der Backend-Server zur Verfügung stellt:
 | ------------- |------------- | ------------- | ------------- |
 | GET | xxx | xxx | gibt alle Sessions zurück |
 
-> /session/by_user/<user_id>
+> /session/by_user/<session_id>
 
 | HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
 | ------------- |------------- | ------------- | ------------- |
 | GET | xxx | xxx | gibt zwei Session-Listen zurück: sessions_i_participate, sessions_to_participate |
 
-> /session/result/<user_id>
+> /session/result/<session_id>
 
 | HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
 | ------------- |------------- | ------------- | ------------- |
