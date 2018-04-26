@@ -44,6 +44,12 @@ Hier wird die API beschrieben, die der Backend-Server zur Verfügung stellt:
 | ------------- |------------- | ------------- | ------------- |
 | GET | xxx | xxx | gibt zwei Session-Listen zurück: sessions_i_participate, sessions_to_participate |
 
+> /session/result/<user_id>
+
+| HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
+| ------------- |------------- | ------------- | ------------- |
+| GET | xxx | xxx | gibt die Ergebnisse der Session mit den Display-Name zurück |
+
 > /session/<session_id>[?update=[add-user|set-score|close]]
 
 | HTTP-Verb | Query | Body-Felder (form-data) | Beschreibung |
